@@ -1,0 +1,16 @@
+# Arquivos gerados pelo Java
+*.class
+out/
+bin/
+target/
+
+# Arquivos internos gerados pelo simulador
+.fsdisk/
+*.dat
+*.tmp
+journal.log
+
+# Configurações locais de IDE
+.idea/
+.vscode/
+*.iml
