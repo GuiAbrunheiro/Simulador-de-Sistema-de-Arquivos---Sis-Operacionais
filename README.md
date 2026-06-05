@@ -3,8 +3,8 @@
 **Projeto:** Simulador de Sistema de Arquivos com Journaling  
 **Linguagem:** Java  
 **Disciplina:** Sistemas Operacionais  
-**Integrantes:** Guilherme Abrunheiro de Souza e __________________________  
-**Link do GitHub:** `COLE_AQUI_O_LINK_DO_REPOSITORIO`
+**Integrantes:** Guilherme Abrunheiro de Souza 
+**Link do GitHub:** `https://github.com/GuiAbrunheiro/Simulador-de-Sistema-de-Arquivos---Sis-Operacionais`
 
 ---
 
